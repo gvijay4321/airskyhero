@@ -73,6 +73,7 @@ const HEROES = [
       { q: "Is this Smit Machchhar's official website?", a: "No. AirSkyHero is an independent site about heroes of the sky. It is not run by or connected to Captain Machchhar, his family or flydubai." }
     ],
     news: [
+      { type: "article", title: "Airlines explore common framework to assess pilots before hiring: IATA exec", outlet: "Business Standard", date: "2026-12-13", url: "https://www.business-standard.com/industry/aviation/airlines-explore-common-framework-to-assess-pilots-before-hiring-iata-exec-126121300507_1.html", image: "https://bsmedia.business-standard.com/_media/bs/img/article/2025-06/03/thumb/fitandfill/1200X628/1748963376-9387.jpg" },
       { type: "video", title: "Flydubai Hero Captain Smit Machchhar Is NDTV Indian Of The Year 2026", outlet: "NDTV", date: "2026-12-07", top: true, url: "https://www.youtube.com/watch?v=ViDmUhOWlt0" },
       { type: "article", title: "University attended by suspected Flydubai attacker stripped of student visa licence", outlet: "Jewish News", date: "2026-12-04", url: "https://www.jewishnews.co.uk/university-attended-by-suspected-flydubai-attacker-stripped-of-student-visa-licence/", image: "images/news/bnu-gateway.jpg", imageCredit: "Mertbiol · CC0" },
       { type: "article", title: "Flydubai resumes TLV route after terror scare, but return of Israeli carriers still up in air", outlet: "The Times of Israel", date: "2026-12-03", image: "images/news/flydubai-resumes-tlv.jpg", imageCredit: "Bahnfrend · CC BY-SA 4.0", url: "https://www.timesofisrael.com/flydubai-resumes-tlv-route-after-terror-scare-but-return-of-israeli-carriers-still-up-in-air" },
@@ -204,6 +205,7 @@ const HEROES = [
     story: "Lead flight attendant David Kimotho and his colleague John Muchina, both from Kenya, gave first aid to Captain Smit Machchhar as he lay bleeding on the cabin floor of flydubai Flight 1073 after the cockpit attack, speaking to each other in Swahili as they checked on him and kept him talking. Kimotho also kept order in the cabin, telling panicking passengers to sit down. The UAE's aviation authority praised the crew's \"remarkable courage and speed of response\".",
     source: "https://www.israelhayom.com/2026/10/05/flydubai-kenyan-flight-attendants-captain-swahili/",
     news: [
+      { type: "article", title: "Ruto recognises two Kenyan crew members for role in FlyDubai flight emergency", outlet: "The Star (Kenya)", date: "2026-12-12", url: "https://www.the-star.co.ke/news/2026-12-12-ruto-recognises-two-kenyan-crew-members-for-role-in-flydubai-flight-emergency", image: "https://cdn.radioafrica.digital/image/2026/12/d847e00c-77bb-49a3-a881-fbac55385048.webp?1797181807663" },
       { type: "article", title: "Kenyan crew's untold role in Flydubai drama", outlet: "Israel Hayom", date: "2026-10-05", url: "https://www.israelhayom.com/2026/10/05/flydubai-kenyan-flight-attendants-captain-swahili/", image: "https://www.israelhayom.com/wp-content/uploads/2026/09/screenshot_2026-09-30_135730-1280x640-1200px.jpg" }
     ],
     image: "images/news/kenya-flag.jpg", imageKind: "scene", imageAlt: "The flag of Kenya",
