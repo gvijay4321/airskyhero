@@ -204,6 +204,7 @@ const HEROES = [
     story: "Lead flight attendant David Kimotho and his colleague John Muchina, both from Kenya, gave first aid to Captain Smit Machchhar as he lay bleeding on the cabin floor of flydubai Flight 1073 after the cockpit attack, speaking to each other in Swahili as they checked on him and kept him talking. Kimotho also kept order in the cabin, telling panicking passengers to sit down. The UAE's aviation authority praised the crew's \"remarkable courage and speed of response\".",
     source: "https://www.israelhayom.com/2026/10/05/flydubai-kenyan-flight-attendants-captain-swahili/",
     news: [
+      { type: "article", title: "Ruto recognises two Kenyan crew members for role in FlyDubai flight emergency", outlet: "The Star (Kenya)", date: "2026-12-12", top: true, url: "https://www.the-star.co.ke/news/2026-12-12-ruto-recognises-two-kenyan-crew-members-for-role-in-flydubai-flight-emergency", image: "https://cdn.radioafrica.digital/image/2026/12/d847e00c-77bb-49a3-a881-fbac55385048.webp?1797149424975" },
       { type: "article", title: "Kenyan crew's untold role in Flydubai drama", outlet: "Israel Hayom", date: "2026-10-05", url: "https://www.israelhayom.com/2026/10/05/flydubai-kenyan-flight-attendants-captain-swahili/", image: "https://www.israelhayom.com/wp-content/uploads/2026/09/screenshot_2026-09-30_135730-1280x640-1200px.jpg" }
     ],
     image: "images/news/kenya-flag.jpg", imageKind: "scene", imageAlt: "The flag of Kenya",
