@@ -73,6 +73,7 @@ const HEROES = [
       { q: "Is this Smit Machchhar's official website?", a: "No. AirSkyHero is an independent site about heroes of the sky. It is not run by or connected to Captain Machchhar, his family or flydubai." }
     ],
     news: [
+      { type: "article", title: "Following Flydubai security failure, Terner changes security arrangements", outlet: "Israel National News", date: "2026-12-16", url: "https://www.israelnationalnews.com/news/438828", image: "https://2.a7.org/files/pictures/000/1232347.jpg" },
       { type: "article", title: "Airlines explore common framework to assess pilots before hiring: IATA exec", outlet: "Business Standard", date: "2026-12-13", url: "https://www.business-standard.com/industry/aviation/airlines-explore-common-framework-to-assess-pilots-before-hiring-iata-exec-126121300507_1.html", image: "https://bsmedia.business-standard.com/_media/bs/img/article/2025-06/03/thumb/fitandfill/1200X628/1748963376-9387.jpg" },
       { type: "video", title: "Flydubai Hero Captain Smit Machchhar Is NDTV Indian Of The Year 2026", outlet: "NDTV", date: "2026-12-07", top: true, url: "https://www.youtube.com/watch?v=ViDmUhOWlt0" },
       { type: "article", title: "University attended by suspected Flydubai attacker stripped of student visa licence", outlet: "Jewish News", date: "2026-12-04", url: "https://www.jewishnews.co.uk/university-attended-by-suspected-flydubai-attacker-stripped-of-student-visa-licence/", image: "images/news/bnu-gateway.jpg", imageCredit: "Mertbiol · CC0" },
